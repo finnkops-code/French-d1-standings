@@ -1,8 +1,8 @@
 {
-  "bijgewerkt": "2026-12-22T15:40:24Z",
-  "bron": "https://baseballtv.fr/en/classements/",
+  "bijgewerkt": "2026-12-22T21:18:05Z",
+  "bron": "https://ffbs.wbsc.org/en/events/2026-championnat-de-france-division-1-baseball/standings",
   "standen": {
-    "Regular season": [
+    "Phase réguliere": [
       {
         "positie": "1",
         "team": "Savigny-sur-Orge Lions",
@@ -11,7 +11,7 @@
         "l": "8",
         "t": "0",
         "pct": ".714",
-        "gb": "-"
+        "gb": "0"
       },
       {
         "positie": "2",
@@ -25,8 +25,8 @@
       },
       {
         "positie": "3",
-        "team": "Montpellier Barracudas",
-        "logo": "https://static.wbsc.org/upload/51a28c3c-a894-cc4d-30ca-b8c705e5bd5d.png",
+        "team": "La Rochelle Boucaniers",
+        "logo": "https://static.wbsc.org/upload/0050079f-5f9e-d803-8839-20992d9cfc18.jpg",
         "w": "17",
         "l": "11",
         "t": "0",
@@ -35,8 +35,8 @@
       },
       {
         "positie": "3",
-        "team": "La Rochelle Boucaniers",
-        "logo": "https://static.wbsc.org/upload/0050079f-5f9e-d803-8839-20992d9cfc18.jpg",
+        "team": "Montpellier Barracudas",
+        "logo": "https://static.wbsc.org/upload/51a28c3c-a894-cc4d-30ca-b8c705e5bd5d.png",
         "w": "17",
         "l": "11",
         "t": "0",
@@ -82,6 +82,28 @@
         "t": "0",
         "pct": ".179",
         "gb": "15"
+      }
+    ],
+    "French Baseball Series": [
+      {
+        "positie": "1",
+        "team": "Savigny-sur-Orge Lions",
+        "logo": "https://static.wbsc.org/upload/e20fa02b-5959-2c18-2def-c682eb6a540f.jpg",
+        "w": "3",
+        "l": "1",
+        "t": "0",
+        "pct": ".750",
+        "gb": "0"
+      },
+      {
+        "positie": "2",
+        "team": "Rouen Huskies",
+        "logo": "https://static.wbsc.org/assets/cms/teams/logo/a18c7fc9-a3ce-81e9-0c12-f2a5ec8eab1e.jpg",
+        "w": "1",
+        "l": "3",
+        "t": "0",
+        "pct": ".250",
+        "gb": "2"
       }
     ]
   }
